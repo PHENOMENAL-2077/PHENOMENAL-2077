@@ -37,5 +37,5 @@
 </p>
 
 <p align="center">
-  <img src="quests.svg" width="100%" alt="Quest log. Done: release my first open source app and my first mod pack. Next: start making my own games. Soon: share more of my projects." />
+  <img src="quest-log.svg" width="100%" alt="Quest log. Done: release my first open source app and my first mod pack. Next: start making my own games. Soon: share more of my projects." />
 </p>
