@@ -24,5 +24,18 @@
 </p>
 
 <p align="center">
-  <img src="quests.svg" width="100%" alt="Quest log. Done: release my first open source app. Next: start making my own games. Soon: share more of my projects." />
+  <a href="https://github.com/PHENOMENAL-2077/windhawk-win10-glass"><img src="windhawk.svg" width="100%" alt="Mod pack: Win10 Glass, a Windows 11 look for Windows 10. Five Windhawk mods made in C++. Open source." /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/PHENOMENAL-2077/windhawk-win10-glass"><img src="windhawk-preview.png" width="100%" alt="Glass File Explorer and taskbar on Windows 10" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/PHENOMENAL-2077/windhawk-win10-glass#install"><img src="https://img.shields.io/github/v/tag/PHENOMENAL-2077/windhawk-win10-glass?style=for-the-badge&label=GET%20THE%20MODS&labelColor=070d1b&color=ff9f1c" alt="Get the mods" /></a>
+  <a href="https://github.com/PHENOMENAL-2077/windhawk-win10-glass"><img src="https://img.shields.io/badge/MADE%20FOR-WINDOWS%2010-2d6299?style=for-the-badge&labelColor=070d1b" alt="Made for Windows 10" /></a>
+</p>
+
+<p align="center">
+  <img src="quests.svg" width="100%" alt="Quest log. Done: release my first open source app and my first mod pack. Next: start making my own games. Soon: share more of my projects." />
 </p>
